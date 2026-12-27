@@ -1,0 +1,462 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="1000" height="620" role="img" aria-label="Indumina Shashendra" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+  <radialGradient id="bg" cx="50%" cy="40%" r="80%">
+    <stop offset="0" stop-color="#2b0009"/><stop offset="0.55" stop-color="#0c0003"/><stop offset="1" stop-color="#000"/>
+  </radialGradient>
+  <radialGradient id="aura" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#ff0033" stop-opacity="0.75"/>
+    <stop offset="0.45" stop-color="#8b0000" stop-opacity="0.35"/>
+    <stop offset="1" stop-color="#000" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="vig" cx="50%" cy="50%" r="75%">
+    <stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.9"/>
+  </radialGradient>
+  <linearGradient id="floorfade" gradientUnits="userSpaceOnUse" x1="0" y1="345" x2="0" y2="620">
+    <stop offset="0" stop-color="#ff0033" stop-opacity="0"/><stop offset="1" stop-color="#ff0033" stop-opacity="0.75"/>
+  </linearGradient>
+  <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#ff5577" stop-opacity="0.16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="namefill" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff"/><stop offset="0.55" stop-color="#ffd6dd"/><stop offset="1" stop-color="#ff2a4d"/>
+  </linearGradient>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="bigblur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="22"/></filter>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+    <rect width="4" height="1" fill="#000" opacity="0.38"/>
+    <animateTransform attributeName="patternTransform" type="translate" values="0 0;0 4" dur="0.5s" repeatCount="indefinite"/>
+  </pattern>
+</defs>
+<rect width="1000" height="620" fill="url(#bg)"/>
+<g filter="url(#bigblur)">
+  <ellipse cx="500" cy="255" rx="300" ry="210" fill="url(#aura)">
+    <animate attributeName="rx" values="270;330;270" dur="4s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+    <animate attributeName="ry" values="190;235;190" dur="4s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+    <animate attributeName="opacity" values="0.7;1;0.7" dur="4s" repeatCount="indefinite"/>
+  </ellipse>
+</g>
+<g font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif" font-size="22" fill="#ff0033">
+<g opacity="0.28">
+  <animateTransform attributeName="transform" type="translate" values="0 -90;0 700" dur="10.2s" begin="-5.7s" repeatCount="indefinite"/>
+  <text x="30" y="0">神</text><text x="30" y="26" opacity="0.7">神</text><text x="30" y="52" opacity="0.4">魂</text>
+</g>
+<g opacity="0.27">
+  <animateTransform attributeName="transform" type="translate" values="0 -90;0 700" dur="8.3s" begin="-6.7s" repeatCount="indefinite"/>
+  <text x="92" y="0">神</text><text x="92" y="26" opacity="0.7">醒</text><text x="92" y="52" opacity="0.4">覚</text>
+</g>
+<g opacity="0.15">
+  <animateTransform attributeName="transform" type="translate" values="0 -90;0 700" dur="7.7s" begin="-2.3s" repeatCount="indefinite"/>
+  <text x="154" y="0">夜</text><text x="154" y="26" opacity="0.7">魂</text><text x="154" y="52" opacity="0.4">醒</text>
+</g>
+<g opacity="0.17">
+  <animateTransform attributeName="transform" type="translate" values="0 -90;0 700" dur="13.9s" begin="-13.4s" repeatCount="indefinite"/>
+  <text x="216" y="0">醒</text><text x="216" y="26" opacity="0.7">覚</text><text x="216" y="52" opacity="0.4">醒</text>
+</g>
+<g opacity="0.28">
+  <animateTransform attributeName="transform" type="translate" values="0 -90;0 700" dur="7.1s" begin="-3.8s" repeatCount="indefinite"/>
+  <text x="278" y="0">影</text><text x="278" y="26" opacity="0.7">影</text><text x="278" y="52" opacity="0.4">闇</text>
+</g>
+<g opacity="0.27">
+  <animateTransform attributeName="transform" type="translate" values="0 -90;0 700" dur="11.2s" begin="-8.7s" repeatCount="indefinite"/>
+  <text x="340" y="0">血</text><text x="340" y="26" opacity="0.7">神</text><text x="340" y="52" opacity="0.4">覚</text>
+</g>
+<g opacity="0.15">
+  <animateTransform attributeName="transform" type="translate" values="0 -90;0 700" dur="10.6s" begin="-6.8s" repeatCount="indefinite"/>
+  <text x="402" y="0">神</text><text x="402" y="26" opacity="0.7">影</text><text x="402" y="52" opacity="0.4">醒</text>
+</g>
+<g opacity="0.19">
+  <animateTransform attributeName="transform" type="translate" values="0 -90;0 700" dur="11.6s" begin="-4.7s" repeatCount="indefinite"/>
+  <text x="464" y="0">魂</text><text x="464" y="26" opacity="0.7">夜</text><text x="464" y="52" opacity="0.4">光</text>
+</g>
+<g opacity="0.20">
+  <animateTransform attributeName="transform" type="translate" values="0 -90;0 700" dur="8.6s" begin="-2.5s" repeatCount="indefinite"/>
+  <text x="526" y="0">夜</text><text x="526" y="26" opacity="0.7">覚</text><text x="526" y="52" opacity="0.4">夜</text>
+</g>
+<g opacity="0.17">
+  <animateTransform attributeName="transform" type="translate" values="0 -90;0 700" dur="12.9s" begin="-5.0s" repeatCount="indefinite"/>
+  <text x="588" y="0">影</text><text x="588" y="26" opacity="0.7">醒</text><text x="588" y="52" opacity="0.4">影</text>
+</g>
+<g opacity="0.15">
+  <animateTransform attributeName="transform" type="translate" values="0 -90;0 700" dur="13.5s" begin="-0.7s" repeatCount="indefinite"/>
+  <text x="650" y="0">鬼</text><text x="650" y="26" opacity="0.7">鬼</text><text x="650" y="52" opacity="0.4">鬼</text>
+</g>
+<g opacity="0.19">
+  <animateTransform attributeName="transform" type="translate" values="0 -90;0 700" dur="11.4s" begin="-8.9s" repeatCount="indefinite"/>
+  <text x="712" y="0">光</text><text x="712" y="26" opacity="0.7">血</text><text x="712" y="52" opacity="0.4">夜</text>
+</g>
+<g opacity="0.25">
+  <animateTransform attributeName="transform" type="translate" values="0 -90;0 700" dur="7.1s" begin="-2.9s" repeatCount="indefinite"/>
+  <text x="774" y="0">夜</text><text x="774" y="26" opacity="0.7">刃</text><text x="774" y="52" opacity="0.4">闇</text>
+</g>
+<g opacity="0.23">
+  <animateTransform attributeName="transform" type="translate" values="0 -90;0 700" dur="7.1s" begin="-3.3s" repeatCount="indefinite"/>
+  <text x="836" y="0">神</text><text x="836" y="26" opacity="0.7">刃</text><text x="836" y="52" opacity="0.4">醒</text>
+</g>
+<g opacity="0.20">
+  <animateTransform attributeName="transform" type="translate" values="0 -90;0 700" dur="10.1s" begin="-1.9s" repeatCount="indefinite"/>
+  <text x="898" y="0">刃</text><text x="898" y="26" opacity="0.7">鬼</text><text x="898" y="52" opacity="0.4">醒</text>
+</g>
+<g opacity="0.19">
+  <animateTransform attributeName="transform" type="translate" values="0 -90;0 700" dur="9.8s" begin="-9.7s" repeatCount="indefinite"/>
+  <text x="960" y="0">影</text><text x="960" y="26" opacity="0.7">光</text><text x="960" y="52" opacity="0.4">覚</text>
+</g>
+</g>
+<g stroke="url(#floorfade)" stroke-width="1.2" fill="none">
+<line x1="500" y1="345" x2="-1600" y2="620"/>
+<line x1="500" y1="345" x2="-1470" y2="620"/>
+<line x1="500" y1="345" x2="-1340" y2="620"/>
+<line x1="500" y1="345" x2="-1210" y2="620"/>
+<line x1="500" y1="345" x2="-1080" y2="620"/>
+<line x1="500" y1="345" x2="-950" y2="620"/>
+<line x1="500" y1="345" x2="-820" y2="620"/>
+<line x1="500" y1="345" x2="-690" y2="620"/>
+<line x1="500" y1="345" x2="-560" y2="620"/>
+<line x1="500" y1="345" x2="-430" y2="620"/>
+<line x1="500" y1="345" x2="-300" y2="620"/>
+<line x1="500" y1="345" x2="-170" y2="620"/>
+<line x1="500" y1="345" x2="-40" y2="620"/>
+<line x1="500" y1="345" x2="90" y2="620"/>
+<line x1="500" y1="345" x2="220" y2="620"/>
+<line x1="500" y1="345" x2="350" y2="620"/>
+<line x1="500" y1="345" x2="480" y2="620"/>
+<line x1="500" y1="345" x2="610" y2="620"/>
+<line x1="500" y1="345" x2="740" y2="620"/>
+<line x1="500" y1="345" x2="870" y2="620"/>
+<line x1="500" y1="345" x2="1000" y2="620"/>
+<line x1="500" y1="345" x2="1130" y2="620"/>
+<line x1="500" y1="345" x2="1260" y2="620"/>
+<line x1="500" y1="345" x2="1390" y2="620"/>
+<line x1="500" y1="345" x2="1520" y2="620"/>
+<line x1="500" y1="345" x2="1650" y2="620"/>
+<line x1="500" y1="345" x2="1780" y2="620"/>
+<line x1="500" y1="345" x2="1910" y2="620"/>
+<line x1="500" y1="345" x2="2040" y2="620"/>
+<line x1="500" y1="345" x2="2170" y2="620"/>
+<line x1="500" y1="345" x2="2300" y2="620"/>
+<line x1="500" y1="345" x2="2430" y2="620"/>
+<line x1="500" y1="345" x2="2560" y2="620"/>
+</g>
+<g stroke="#ff0033" fill="none">
+<line x1="0" x2="1000" y1="345" y2="345">
+  <animate attributeName="y1" values="345;620" dur="4.5s" begin="0.00s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 0.6"/>
+  <animate attributeName="y2" values="345;620" dur="4.5s" begin="0.00s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 0.6"/>
+  <animate attributeName="stroke-opacity" values="0;0.85" dur="4.5s" begin="0.00s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 0.6"/>
+  <animate attributeName="stroke-width" values="0.4;3" dur="4.5s" begin="0.00s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 0.6"/>
+</line>
+<line x1="0" x2="1000" y1="345" y2="345">
+  <animate attributeName="y1" values="345;620" dur="4.5s" begin="-0.50s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 0.6"/>
+  <animate attributeName="y2" values="345;620" dur="4.5s" begin="-0.50s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 0.6"/>
+  <animate attributeName="stroke-opacity" values="0;0.85" dur="4.5s" begin="-0.50s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 0.6"/>
+  <animate attributeName="stroke-width" values="0.4;3" dur="4.5s" begin="-0.50s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 0.6"/>
+</line>
+<line x1="0" x2="1000" y1="345" y2="345">
+  <animate attributeName="y1" values="345;620" dur="4.5s" begin="-1.00s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 0.6"/>
+  <animate attributeName="y2" values="345;620" dur="4.5s" begin="-1.00s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 0.6"/>
+  <animate attributeName="stroke-opacity" values="0;0.85" dur="4.5s" begin="-1.00s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 0.6"/>
+  <animate attributeName="stroke-width" values="0.4;3" dur="4.5s" begin="-1.00s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 0.6"/>
+</line>
+<line x1="0" x2="1000" y1="345" y2="345">
+  <animate attributeName="y1" values="345;620" dur="4.5s" begin="-1.50s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 0.6"/>
+  <animate attributeName="y2" values="345;620" dur="4.5s" begin="-1.50s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 0.6"/>
+  <animate attributeName="stroke-opacity" values="0;0.85" dur="4.5s" begin="-1.50s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 0.6"/>
+  <animate attributeName="stroke-width" values="0.4;3" dur="4.5s" begin="-1.50s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 0.6"/>
+</line>
+<line x1="0" x2="1000" y1="345" y2="345">
+  <animate attributeName="y1" values="345;620" dur="4.5s" begin="-2.00s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 0.6"/>
+  <animate attributeName="y2" values="345;620" dur="4.5s" begin="-2.00s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 0.6"/>
+  <animate attributeName="stroke-opacity" values="0;0.85" dur="4.5s" begin="-2.00s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 0.6"/>
+  <animate attributeName="stroke-width" values="0.4;3" dur="4.5s" begin="-2.00s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 0.6"/>
+</line>
+<line x1="0" x2="1000" y1="345" y2="345">
+  <animate attributeName="y1" values="345;620" dur="4.5s" begin="-2.50s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 0.6"/>
+  <animate attributeName="y2" values="345;620" dur="4.5s" begin="-2.50s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 0.6"/>
+  <animate attributeName="stroke-opacity" values="0;0.85" dur="4.5s" begin="-2.50s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 0.6"/>
+  <animate attributeName="stroke-width" values="0.4;3" dur="4.5s" begin="-2.50s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 0.6"/>
+</line>
+<line x1="0" x2="1000" y1="345" y2="345">
+  <animate attributeName="y1" values="345;620" dur="4.5s" begin="-3.00s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 0.6"/>
+  <animate attributeName="y2" values="345;620" dur="4.5s" begin="-3.00s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 0.6"/>
+  <animate attributeName="stroke-opacity" values="0;0.85" dur="4.5s" begin="-3.00s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 0.6"/>
+  <animate attributeName="stroke-width" values="0.4;3" dur="4.5s" begin="-3.00s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 0.6"/>
+</line>
+<line x1="0" x2="1000" y1="345" y2="345">
+  <animate attributeName="y1" values="345;620" dur="4.5s" begin="-3.50s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 0.6"/>
+  <animate attributeName="y2" values="345;620" dur="4.5s" begin="-3.50s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 0.6"/>
+  <animate attributeName="stroke-opacity" values="0;0.85" dur="4.5s" begin="-3.50s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 0.6"/>
+  <animate attributeName="stroke-width" values="0.4;3" dur="4.5s" begin="-3.50s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 0.6"/>
+</line>
+<line x1="0" x2="1000" y1="345" y2="345">
+  <animate attributeName="y1" values="345;620" dur="4.5s" begin="-4.00s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 0.6"/>
+  <animate attributeName="y2" values="345;620" dur="4.5s" begin="-4.00s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 0.6"/>
+  <animate attributeName="stroke-opacity" values="0;0.85" dur="4.5s" begin="-4.00s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 0.6"/>
+  <animate attributeName="stroke-width" values="0.4;3" dur="4.5s" begin="-4.00s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.55 0 1 0.6"/>
+</line>
+</g>
+<line x1="0" y1="345" x2="1000" y2="345" stroke="#ff0033" stroke-width="1.5" opacity="0.8" filter="url(#glow)"/>
+<g transform="translate(500,245)" filter="url(#glow)" fill="none">
+<g><animateTransform attributeName="transform" type="rotate" values="0;360" dur="48s" repeatCount="indefinite"/>
+<ellipse rx="150" ry="150" stroke="#ff0033" stroke-width="2.6"><animate attributeName="rx" values="150;4;150" dur="7s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.37 0 0.63 1;0.37 0 0.63 1"/></ellipse>
+<ellipse rx="150" ry="150" stroke="#ffb3c0" stroke-width="1.4"><animate attributeName="ry" values="4;150;4" dur="9s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.37 0 0.63 1;0.37 0 0.63 1"/></ellipse>
+<g transform="rotate(45)"><ellipse rx="118" ry="118" stroke="#d4002a" stroke-width="2.2"><animate attributeName="rx" values="4;118;4" dur="11s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.37 0 0.63 1;0.37 0 0.63 1"/></ellipse></g>
+<g transform="rotate(-45)"><ellipse rx="118" ry="118" stroke="#8b0000" stroke-width="2.4"><animate attributeName="ry" values="118;4;118" dur="13s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.37 0 0.63 1;0.37 0 0.63 1"/></ellipse></g>
+<ellipse rx="86" ry="86" stroke="#ff5577" stroke-width="1" stroke-dasharray="3 7"><animate attributeName="rx" values="86;3;86" dur="5s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.37 0 0.63 1;0.37 0 0.63 1"/></ellipse>
+</g>
+<ellipse rx="215" ry="56" stroke="#ff0033" stroke-width="0.8" opacity="0.5" stroke-dasharray="2 6"/>
+<circle r="5" fill="#fff">
+  <animateMotion dur="6s" begin="0s" repeatCount="indefinite" path="M215,0 A215,56 0 1,1 -215,0 A215,56 0 1,1 215,0"/>
+  <animate attributeName="r" values="5;9;5;2;5" keyTimes="0;0.25;0.5;0.75;1" dur="6s" begin="0s" repeatCount="indefinite"/>
+</circle>
+<circle r="5" fill="#fff">
+  <animateMotion dur="6s" begin="-2s" repeatCount="indefinite" path="M215,0 A215,56 0 1,1 -215,0 A215,56 0 1,1 215,0"/>
+  <animate attributeName="r" values="5;9;5;2;5" keyTimes="0;0.25;0.5;0.75;1" dur="6s" begin="-2s" repeatCount="indefinite"/>
+</circle>
+<circle r="5" fill="#fff">
+  <animateMotion dur="6s" begin="-4s" repeatCount="indefinite" path="M215,0 A215,56 0 1,1 -215,0 A215,56 0 1,1 215,0"/>
+  <animate attributeName="r" values="5;9;5;2;5" keyTimes="0;0.25;0.5;0.75;1" dur="6s" begin="-4s" repeatCount="indefinite"/>
+</circle>
+<g><animateTransform attributeName="transform" type="rotate" values="0;360" dur="12s" repeatCount="indefinite"/><rect x="-46" y="-46" width="92" height="92" stroke="#ff0033" stroke-width="2"/></g>
+<g><animateTransform attributeName="transform" type="rotate" values="360;0" dur="9s" repeatCount="indefinite"/><g transform="rotate(45)"><rect x="-46" y="-46" width="92" height="92" stroke="#ffb3c0" stroke-width="1.4"/></g></g>
+<circle r="22" fill="#ff0033" stroke="none"><animate attributeName="r" values="18;27;18" dur="2s" repeatCount="indefinite"/></circle>
+<circle r="7" fill="#fff" stroke="none"><animate attributeName="opacity" values="1;0.4;1" dur="2s" repeatCount="indefinite"/></circle>
+</g>
+<g filter="url(#glow)">
+<circle cx="708" cy="480" r="1.7" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="4.8s" begin="-4.1s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="708;721" dur="4.8s" begin="-4.1s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="4.8s" begin="-4.1s" repeatCount="indefinite"/>
+</circle>
+<circle cx="284" cy="480" r="3.6" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="4.0s" begin="-1.0s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="284;309" dur="4.0s" begin="-1.0s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="4.0s" begin="-1.0s" repeatCount="indefinite"/>
+</circle>
+<circle cx="408" cy="480" r="1.9" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="3.3s" begin="-0.3s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="408;415" dur="3.3s" begin="-0.3s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="3.3s" begin="-0.3s" repeatCount="indefinite"/>
+</circle>
+<circle cx="361" cy="480" r="2.6" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="4.7s" begin="-2.1s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="361;403" dur="4.7s" begin="-2.1s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="4.7s" begin="-2.1s" repeatCount="indefinite"/>
+</circle>
+<circle cx="491" cy="480" r="2.6" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="6.9s" begin="-1.3s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="491;460" dur="6.9s" begin="-1.3s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="6.9s" begin="-1.3s" repeatCount="indefinite"/>
+</circle>
+<circle cx="721" cy="480" r="3.2" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="4.1s" begin="-0.8s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="721;742" dur="4.1s" begin="-0.8s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="4.1s" begin="-0.8s" repeatCount="indefinite"/>
+</circle>
+<circle cx="738" cy="480" r="1.7" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="7.3s" begin="-6.4s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="738;747" dur="7.3s" begin="-6.4s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="7.3s" begin="-6.4s" repeatCount="indefinite"/>
+</circle>
+<circle cx="458" cy="480" r="1.4" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="3.2s" begin="-3.1s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="458;434" dur="3.2s" begin="-3.1s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="3.2s" begin="-3.1s" repeatCount="indefinite"/>
+</circle>
+<circle cx="610" cy="480" r="1.8" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="6.7s" begin="-4.0s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="610;592" dur="6.7s" begin="-4.0s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="6.7s" begin="-4.0s" repeatCount="indefinite"/>
+</circle>
+<circle cx="325" cy="480" r="2.9" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="3.3s" begin="-0.8s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="325;330" dur="3.3s" begin="-0.8s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="3.3s" begin="-0.8s" repeatCount="indefinite"/>
+</circle>
+<circle cx="690" cy="480" r="2.7" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="4.3s" begin="-3.9s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="690;664" dur="4.3s" begin="-3.9s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="4.3s" begin="-3.9s" repeatCount="indefinite"/>
+</circle>
+<circle cx="239" cy="480" r="1.8" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="5.0s" begin="-0.3s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="239;210" dur="5.0s" begin="-0.3s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="5.0s" begin="-0.3s" repeatCount="indefinite"/>
+</circle>
+<circle cx="429" cy="480" r="2.6" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="3.6s" begin="-1.3s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="429;464" dur="3.6s" begin="-1.3s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="3.6s" begin="-1.3s" repeatCount="indefinite"/>
+</circle>
+<circle cx="759" cy="480" r="2.8" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="6.1s" begin="-3.6s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="759;727" dur="6.1s" begin="-3.6s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="6.1s" begin="-3.6s" repeatCount="indefinite"/>
+</circle>
+<circle cx="249" cy="480" r="1.2" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="7.1s" begin="-5.0s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="249;291" dur="7.1s" begin="-5.0s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="7.1s" begin="-5.0s" repeatCount="indefinite"/>
+</circle>
+<circle cx="241" cy="480" r="2.7" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="5.2s" begin="-3.8s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="241;225" dur="5.2s" begin="-3.8s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="5.2s" begin="-3.8s" repeatCount="indefinite"/>
+</circle>
+<circle cx="770" cy="480" r="1.4" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="5.5s" begin="-4.0s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="770;806" dur="5.5s" begin="-4.0s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="5.5s" begin="-4.0s" repeatCount="indefinite"/>
+</circle>
+<circle cx="628" cy="480" r="2.9" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="6.6s" begin="-6.0s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="628;615" dur="6.6s" begin="-6.0s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="6.6s" begin="-6.0s" repeatCount="indefinite"/>
+</circle>
+<circle cx="600" cy="480" r="3.4" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="6.9s" begin="-2.9s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="600;626" dur="6.9s" begin="-2.9s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="6.9s" begin="-2.9s" repeatCount="indefinite"/>
+</circle>
+<circle cx="696" cy="480" r="2.6" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="5.8s" begin="-2.2s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="696;704" dur="5.8s" begin="-2.2s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="5.8s" begin="-2.2s" repeatCount="indefinite"/>
+</circle>
+<circle cx="559" cy="480" r="1.4" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="5.9s" begin="-5.8s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="559;593" dur="5.9s" begin="-5.8s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="5.9s" begin="-5.8s" repeatCount="indefinite"/>
+</circle>
+<circle cx="623" cy="480" r="2.1" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="6.3s" begin="-3.7s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="623;618" dur="6.3s" begin="-3.7s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="6.3s" begin="-3.7s" repeatCount="indefinite"/>
+</circle>
+<circle cx="683" cy="480" r="1.4" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="6.4s" begin="-0.2s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="683;692" dur="6.4s" begin="-0.2s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="6.4s" begin="-0.2s" repeatCount="indefinite"/>
+</circle>
+<circle cx="490" cy="480" r="1.8" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="6.1s" begin="-3.1s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="490;500" dur="6.1s" begin="-3.1s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="6.1s" begin="-3.1s" repeatCount="indefinite"/>
+</circle>
+<circle cx="727" cy="480" r="1.8" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="3.1s" begin="-0.9s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="727;743" dur="3.1s" begin="-0.9s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="3.1s" begin="-0.9s" repeatCount="indefinite"/>
+</circle>
+<circle cx="339" cy="480" r="1.6" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="7.1s" begin="-4.7s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="339;334" dur="7.1s" begin="-4.7s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="7.1s" begin="-4.7s" repeatCount="indefinite"/>
+</circle>
+<circle cx="712" cy="480" r="2.0" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="6.0s" begin="-1.2s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="712;705" dur="6.0s" begin="-1.2s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="6.0s" begin="-1.2s" repeatCount="indefinite"/>
+</circle>
+<circle cx="665" cy="480" r="3.4" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="7.0s" begin="-2.7s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="665;673" dur="7.0s" begin="-2.7s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="7.0s" begin="-2.7s" repeatCount="indefinite"/>
+</circle>
+<circle cx="401" cy="480" r="1.5" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="5.2s" begin="-4.4s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="401;432" dur="5.2s" begin="-4.4s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="5.2s" begin="-4.4s" repeatCount="indefinite"/>
+</circle>
+<circle cx="614" cy="480" r="3.5" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="4.2s" begin="-0.7s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="614;610" dur="4.2s" begin="-0.7s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="4.2s" begin="-0.7s" repeatCount="indefinite"/>
+</circle>
+<circle cx="379" cy="480" r="1.7" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="4.9s" begin="-3.0s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="379;378" dur="4.9s" begin="-3.0s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="4.9s" begin="-3.0s" repeatCount="indefinite"/>
+</circle>
+<circle cx="400" cy="480" r="3.2" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="7.4s" begin="-3.4s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="400;362" dur="7.4s" begin="-3.4s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="7.4s" begin="-3.4s" repeatCount="indefinite"/>
+</circle>
+<circle cx="247" cy="480" r="3.3" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="3.2s" begin="-2.3s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="247;253" dur="3.2s" begin="-2.3s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="3.2s" begin="-2.3s" repeatCount="indefinite"/>
+</circle>
+<circle cx="397" cy="480" r="3.1" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="3.1s" begin="-0.4s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="397;393" dur="3.1s" begin="-0.4s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="3.1s" begin="-0.4s" repeatCount="indefinite"/>
+</circle>
+<circle cx="243" cy="480" r="3.2" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="4.1s" begin="-0.6s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="243;203" dur="4.1s" begin="-0.6s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="4.1s" begin="-0.6s" repeatCount="indefinite"/>
+</circle>
+<circle cx="570" cy="480" r="2.3" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="5.8s" begin="-3.8s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="570;597" dur="5.8s" begin="-3.8s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="5.8s" begin="-3.8s" repeatCount="indefinite"/>
+</circle>
+<circle cx="748" cy="480" r="2.8" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="3.9s" begin="-1.9s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="748;719" dur="3.9s" begin="-1.9s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="3.9s" begin="-1.9s" repeatCount="indefinite"/>
+</circle>
+<circle cx="236" cy="480" r="2.3" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="6.2s" begin="-1.1s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="236;215" dur="6.2s" begin="-1.1s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="6.2s" begin="-1.1s" repeatCount="indefinite"/>
+</circle>
+<circle cx="417" cy="480" r="2.9" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="5.3s" begin="-3.3s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="417;440" dur="5.3s" begin="-3.3s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="5.3s" begin="-3.3s" repeatCount="indefinite"/>
+</circle>
+<circle cx="442" cy="480" r="3.1" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="7.1s" begin="-0.6s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="442;481" dur="7.1s" begin="-0.6s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="7.1s" begin="-0.6s" repeatCount="indefinite"/>
+</circle>
+<circle cx="620" cy="480" r="1.5" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="5.0s" begin="-3.2s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="620;657" dur="5.0s" begin="-3.2s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="5.0s" begin="-3.2s" repeatCount="indefinite"/>
+</circle>
+<circle cx="433" cy="480" r="2.6" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="7.0s" begin="-5.5s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="433;473" dur="7.0s" begin="-5.5s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="7.0s" begin="-5.5s" repeatCount="indefinite"/>
+</circle>
+<circle cx="480" cy="480" r="2.8" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="3.9s" begin="-2.8s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="480;509" dur="3.9s" begin="-2.8s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="3.9s" begin="-2.8s" repeatCount="indefinite"/>
+</circle>
+<circle cx="576" cy="480" r="2.9" fill="#ff3355" opacity="0">
+  <animate attributeName="cy" values="500;70" dur="4.0s" begin="-3.6s" repeatCount="indefinite"/>
+  <animate attributeName="cx" values="576;620" dur="4.0s" begin="-3.6s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.25;1" dur="4.0s" begin="-3.6s" repeatCount="indefinite"/>
+</circle>
+</g>
+<text x="500" y="498" text-anchor="middle" font-family="Impact,'Arial Black','Haettenschweiler',sans-serif" font-size="54" textLength="800" lengthAdjust="spacingAndGlyphs" fill="#ff0033" opacity="0.85">INDUMINA SHASHENDRA<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-7 1;5 -1;-3 0;0 0;0 0" keyTimes="0;0.78;0.80;0.83;0.86;0.88;1" calcMode="discrete" dur="4s" begin="0s" repeatCount="indefinite"/></text>
+<text x="500" y="498" text-anchor="middle" font-family="Impact,'Arial Black','Haettenschweiler',sans-serif" font-size="54" textLength="800" lengthAdjust="spacingAndGlyphs" fill="#00e5ff" opacity="0.55">INDUMINA SHASHENDRA<animateTransform attributeName="transform" type="translate" values="0 0;0 0;6 -1;-5 1;3 0;0 0;0 0" keyTimes="0;0.78;0.80;0.83;0.86;0.88;1" calcMode="discrete" dur="4s" begin="0s" repeatCount="indefinite"/></text>
+<text x="500" y="498" text-anchor="middle" font-family="Impact,'Arial Black','Haettenschweiler',sans-serif" font-size="54" textLength="800" lengthAdjust="spacingAndGlyphs" fill="url(#namefill)" filter="url(#glow)">INDUMINA SHASHENDRA</text>
+<text x="500" y="540" text-anchor="middle" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif" font-size="19" letter-spacing="9" fill="#ffb3c0">『 AURA 』 影 ・ 夜 ・ 刃<animate attributeName="opacity" values="0.55;1;0.55" dur="3s" repeatCount="indefinite"/></text>
+<text x="500" y="578" text-anchor="middle" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif" font-size="15" letter-spacing="4" fill="#ff0033">静かなる者ほど、最も危険<animate attributeName="opacity" values="0.4;0.95;0.4" dur="5s" repeatCount="indefinite"/></text>
+<g stroke="#ff0033" stroke-width="2.5" fill="none" filter="url(#glow)"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.4s" repeatCount="indefinite"/>
+<path d="M24,70 L24,24 L70,24"/>
+<path d="M976,70 L976,24 L930,24"/>
+<path d="M24,550 L24,596 L70,596"/>
+<path d="M976,550 L976,596 L930,596"/>
+</g>
+<g font-family="Consolas,'Courier New',monospace" font-size="12" fill="#ff0033"><text x="44" y="46">SYS//AURA.ONLINE<animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/></text><text x="956" y="46" text-anchor="end" opacity="0.8">FREE-SCRAPES v1.0</text><text x="44" y="586" opacity="0.7">LAT 07.2083 N</text><text x="956" y="586" text-anchor="end" opacity="0.7">LON 79.8358 E</text></g>
+<rect x="-250" y="0" width="140" height="620" fill="url(#sweep)" transform="skewX(-20)"><animate attributeName="x" values="-250;1300" dur="6s" repeatCount="indefinite"/></rect>
+<rect width="1000" height="620" fill="url(#scan)"/>
+<rect width="1000" height="620" fill="url(#vig)"/>
+<rect x="1" y="1" width="998" height="618" fill="none" stroke="#8b0000" stroke-width="2"/>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToxNjdlNmY1NC01NzJmLTQ4OWYtOGEwYi1kN2VkZjViOTc3ZTkAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaJn4kMbqGW6IvdP6Zh+Ii3cAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoyM2VmNjUzYi0zZTRkLTQ1MjYtYjdhYi0wMWM1MDNhMmMyOGFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoRQjxFuPIQsLDvo8ZWhsp+QAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggN94+dVF6t6PpkjjwJef9vMfUGR2jTpqvSk9LJ8Ft1RakZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaOwjdzFWvImdDnfK32Ww114AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIPb4m/qaWO6jAumZEKFG9dK0kK6eDsowT/sJ0/yepUIBZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GZZmZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjE2N2U2ZjU0LTU3MmYtNDg5Zi04YTBiLWQ3ZWRmNWI5NzdlOS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjMzNWRmNzBiLTgzYTMtNGUxZi1iOTJlLTZkZmYxMjBlMDcyNHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCA33j51UXq3o+mSOPAl5/28x9QZHaNOmq9KT0snwW3VFqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg5dUfsh2qahYoRUg9PM2tnvpaUw4630cMAc3bB/nfwESiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggrm6z8GcUjjwan6ztPI9B66Sko9+z+UBDoVg5KF0M+i90Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQIE325ZEkorSbax74Pt8kTpTGpMDiMzNOb0HOOZb7ziuBoKF1zH/6WiBP5718x+CXfkyTsEEFveBVeW2omzUC9c=</c2pa:manifest></metadata></svg>
