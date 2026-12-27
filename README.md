@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://i.pinimg.com/originals/f8/fb/90/f8fb90452d47c229d2dbaaabaa0aa764.gif" alt="Lord Indumina" width="100%"/>
+  <img src="./banner.gif" alt="Lord Indumina" width="100%"/>
 </p>
 
 <h1 align="center">Lord Indumina</h1>
@@ -14,16 +14,16 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=shashendraindumina44-gif&label=Profile%20Views&color=334155&style=for-the-badge" alt="Profile Views"/>
-  <img src="https://img.shields.io/github/followers/shashendraindumina44-gif?style=for-the-badge&logo=github&label=Followers&color=1e293b" alt=" GitHub Followers"/>
+  <img src="https://img.shields.io/github/followers/shashendraindumina44-gif?style=for-the-badge&logo=github&label=Followers&color=1e293b" alt="GitHub Followers"/>
   <img src="https://img.shields.io/badge/From-Sri%20Lanka-334155?style=for-the-badge" alt="Sri Lanka"/>
 </p>
 
 <p align="center">
   <a href="https://whatsapp.com/channel/0029VbEU6yMJP20vycTqXB41">
-    <img src="https://img.shields.io/badge/WhatsApp-Follow%20My%20Channel-128C7E?style=for-the-badge&logo=whatsapp&logoColor=white" alt=" WhatsApp Channel"/>
+    <img src="https://img.shields.io/badge/WhatsApp-Follow%20My%20Channel-128C7E?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp Channel"/>
   </a>
   <a href="https://github.com/shashendraindumina44-gif">
-    <img src="https://img.shields.io/badge/GitHub-shashendraindumina44--gif-0f172a?style=for-the-badge&logo=github" alt=" GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-shashendraindumina44--gif-0f172a?style=for-the-badge&logo=github" alt="GitHub"/>
   </a>
 </p>
 
@@ -91,22 +91,22 @@ const lordIndumina = {
   <img src="https://img.shields.io/badge/JavaScript-1e293b?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/>
   <img src="https://img.shields.io/badge/Express.js-0f172a?style=flat-square&logo=express&logoColor=white" alt="Express.js"/>
   <img src="https://img.shields.io/badge/Cheerio-1e293b?style=flat-square&logo=cheerio&logoColor=E87A24" alt="Cheerio"/>
-  <img src="https://img.shields.io/badge/Axios-1e293b?style=flat-square&logo=axios&logoColor=a8c0d8" alt=" 【entity-Axios¦canonical_name=Axios】"/>
+  <img src="https://img.shields.io/badge/Axios-1e293b?style=flat-square&logo=axios&logoColor=a8c0d8" alt="Axios"/>
   <img src="https://img.shields.io/badge/HTML5-1e293b?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5"/>
   <img src="https://img.shields.io/badge/CSS3-1e293b?style=flat-square&logo=css3&logoColor=1572B6" alt="CSS3"/>
 </p>
 
 ---
 
-## 📊 【entity-GitHub¦canonical_name=GitHub】 Stats
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shashendraindumina44-gif&show_icons=true&hide_border=true&bg_color=0b1220&title_color=a8c0d8&icon_color=7c93ad&text_color=cbd5e1" alt=" 【entity-GitHub¦canonical_name=GitHub】 Stats" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=shashendraindumina44-gif&show_icons=true&hide_border=true&bg_color=0b1220&title_color=a8c0d8&icon_color=7c93ad&text_color=cbd5e1" alt="GitHub Stats" height="165"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shashendraindumina44-gif&layout=compact&hide_border=true&bg_color=0b1220&title_color=a8c0d8&text_color=cbd5e1" alt="Top Languages" height="165"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=shashendraindumina44-gif&hide_border=true&background=0b1220&ring=a8c0d8&fire=7c93ad&currStreakLabel=a8c0d8&sideLabels=cbd5e1&dates=94a3b8&currStreakNum=cbd5e1&sideNums=cbd5e1" alt=" GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com?user=shashendraindumina44-gif&hide_border=true&background=0b1220&ring=a8c0d8&fire=7c93ad&currStreakLabel=a8c0d8&sideLabels=cbd5e1&dates=94a3b8&currStreakNum=cbd5e1&sideNums=cbd5e1" alt="GitHub Streak"/>
 </p>
 
 ---
@@ -143,7 +143,7 @@ const lordIndumina = {
 ---
 
 <p align="center">
-  <img src="https://i.pinimg.com/originals/f8/fb/90/f8fb90452d47c229d2dbaaabaa0aa764.gif" alt="Lord Indumina" width="720"/>
+  <img src="./banner.gif" alt="Lord Indumina" width="720"/>
 </p>
 
 <p align="center">
